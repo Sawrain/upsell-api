@@ -1,0 +1,11 @@
+# Ignore everything not needed for the container image
+target
+.git
+.gitignore
+.idea
+*.iml
+*.log
+.DS_Store
+node_modules
+.vscode
+.env
